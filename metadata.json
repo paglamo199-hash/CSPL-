@@ -1,0 +1,6 @@
+{
+  "name": "CSPL Cricket Score XR",
+  "description": "Live spatial cricket scoreboard and interactive 3D pitch diorama for Chandpur Sarbamangala Premier League (CSPL).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
